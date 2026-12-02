@@ -21,7 +21,7 @@ export default function Contact() {
       </Section>
       <footer className="footer">
         <div className="wrap">
-          © {new Date().getFullYear()} {profile.name}. Built with Next.js.
+          © 2026 {profile.name}. Built with Next.js.
         </div>
       </footer>
     </>
