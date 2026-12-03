@@ -73,6 +73,7 @@ export default function Hero() {
             <div className="btn-row">
               <a className="btn" href="#projects">See my projects</a>
               <a className="btn ghost" href="#contact">Get in touch</a>
+              <a className="btn ghost" href="/resume.pdf" download="Patrick-Ramos-Resume.pdf">Download resume</a>
             </div>
           </motion.div>
         </div>

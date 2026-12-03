@@ -12,11 +12,11 @@ export default function About() {
         <div className="card">
           <span className="muted small">College, 2024 to 2028</span>
           <h3>{profile.course}</h3>
-          <span className="muted">{profile.school}, currently {profile.year}</span>
+          <span className="muted">{profile.school}</span>
         </div>
         <div className="card">
-          <span className="muted small">Senior high school, 2022 to 2024</span>
-          <h3>Technical Drafting (ICT)</h3>
+          <span className="muted small">Senior High School, 2022 to 2024</span>
+          <h3>ICT - Technical Drafting</h3>
           <span className="muted">Libon Agro-Industrial High School</span>
         </div>
       </div>

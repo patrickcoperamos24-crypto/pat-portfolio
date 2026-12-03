@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, Caveat, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import CookieBanner from "@/components/ui/CookieBanner"; // NEW
 import { profile } from "@/data/profile";
 
 const sans = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-sans" });
@@ -9,7 +10,7 @@ const script = Caveat({ subsets: ["latin"], variable: "--font-script" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  title: `${profile.name} | BSIT Student`,
+  title: `${profile.name} | Portfolio`,
   description: `Portfolio of ${profile.name}, ${profile.year} ${profile.course} student at ${profile.school}.`,
 };
 
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Navbar />
         {children}
+        <CookieBanner /> {/* NEW */}
       </body>
     </html>
   );
