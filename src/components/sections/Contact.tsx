@@ -12,7 +12,12 @@ export default function Contact() {
             <span className="muted">{profile.location}</span>
           </div>
           <div className="socials">
-            <a className="btn" href={`mailto:${profile.email}`}>Send an email</a>
+            <a
+              className="btn"
+              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}&su=${encodeURIComponent("Hello Pat")}`}
+              target="_blank" rel="noopener noreferrer">
+              Email me on Gmail
+            </a>
             <a className="btn ghost" href={profile.links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
             <a className="btn ghost" href={profile.links.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
             <a className="btn ghost" href={profile.links.instagram} target="_blank" rel="noopener noreferrer">Instagram</a>
