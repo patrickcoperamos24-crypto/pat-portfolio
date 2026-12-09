@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, Caveat, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
-import CookieBanner from "@/components/ui/CookieBanner"; // NEW
+import CookieBanner from "@/components/ui/CookieBanner";
+import ChatWidget from "@/components/ui/ChatWidget";
 import { profile } from "@/data/profile";
 
 const sans = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-sans" });
@@ -26,7 +27,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Navbar />
         {children}
-        <CookieBanner /> {/* NEW */}
+        <CookieBanner />
+        <ChatWidget />
       </body>
     </html>
   );
