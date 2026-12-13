@@ -12,7 +12,7 @@ export const profile = {
   location: "Libon, Albay",
   email: "raze1kaito@gmail.com",
   phone: "09207514709",
-  portrait: "/images/portrait/center.png",
+  portrait: "/images/portrait/center.jpeg",
   links: {
     github: "https://github.com/patrickcoperamos24-crypto",
     facebook: "https://www.facebook.com/ramos.patrickv",

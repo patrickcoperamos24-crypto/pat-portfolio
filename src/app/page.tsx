@@ -5,11 +5,13 @@ import Projects from "@/components/sections/Projects";
 import Certifications from "@/components/sections/Certifications";
 import Contact from "@/components/sections/Contact";
 import GithubActivity from "@/components/sections/GithubActivity";
+import TechMarquee from "@/components/ui/TechMarquee";
 
 export default function Home() {
   return (
     <main>
       <Hero />
+      <TechMarquee />
       <About />
       <Skills />
       <Projects />
